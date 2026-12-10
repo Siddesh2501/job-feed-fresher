@@ -7,5 +7,4 @@
 - Made dedupe case-insensitive and alias-aware; tracking params no longer matter.
 - Added `search(jobs, city, role_contains, fresher_only)` sorted newest first.
 - Added `app.py`, a stdlib HTTP server exposing `GET /jobs?city=Pune&q=analyst`.
-- Added a mobile-first `index.html` with city filter and search over `data/jobs.json`.
 - Threw away nothing; kept the original function names and file layout.
